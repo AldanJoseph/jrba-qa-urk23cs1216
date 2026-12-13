@@ -34,5 +34,23 @@
 
 # | `python qa\_metrics.py out/results.xml bugs.csv traceability.csv` | Generate QA metrics and release decision |
 
+## Final QA Results
+
+| Metric | Result |
+|---|---|
+| Total automated tests | 135 |
+| Passed | 121 |
+| Expected failures | 14 |
+| Unexpected failures | 0 |
+| Pass rate | 100% |
+| Requirement coverage | 100% |
+| Open Critical defects | 1 |
+| Open Major defects | 7 |
+| Open Minor defects | 2 |
+| Release decision | NO-GO |
+
+The release does not meet the SRS exit criteria because one Critical and seven Major defects remain open. Expected failures are excluded from the pass rate.
+
+
 
 
